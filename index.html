@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Thumb Gardens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root {
+      --color-primary: #0A5F3C;
+      --color-accent: #D97706;
+      --color-white: #ffffff;
+      --color-black: #000000;
+      --spacing-1: 4px;
+      --spacing-2: 8px;
+      --spacing-3: 12px;
+      --spacing-4: 16px;
+      --spacing-5: 20px;
+      --spacing-6: 24px;
+      --duration-medium: 0.3s;
+      --ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+    .font-heading {
+      font-weight: 700;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .invisible {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    .visible {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+    }
+    .hero {
+      position: relative;
+      background-image: url('https://picsum.photos/1200/800?gardenhero');
+      background-size: cover;
+      background-position: center;
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-white);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    .hero > * {
+      position: relative;
+      text-align: center;
+    }
+    #back-to-top {
+      width: 40px;
+      height: 40px;
+    }
+    .card img:hover {
+      transform: scale(1.03);
+    }
+    .error {
+      color: #e53e3e;
+      font-size: 0.875rem;
+    }
+    #nav-menu {
+      display: none;
+    }
+    @media (min-width: 768px) {
+      #nav-menu {
+        display: flex !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-bg text-text">
+
+<a class="skip-link sr-only" href="#hero">Skip to content</a>
+
+<a href="#contact" class="skip-link sr-only">Skip to contact</a>
+
+<a href="#footer" class="skip-link sr-only">Skip to footer</a>
+
+<a href="#hero" class="skip-link sr-only">Skip to hero</a>
+
+<a href="#about" class="skip-link sr-only">Skip to about</a>
+
+<a href="#services" class="skip-link sr-only">Skip to services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Skip to portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Skip to testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Skip to contact</a>
+
+<a href="#footer" class="skip-link sr-only">Skip to footer</a>
+
+<a href="#top" class="skip-link sr-only">Skip to top</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#" class="skip-link sr-only">Home</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<a href="#hero" class="skip-link sr-only">Hero</a>
+
+<a href="#about" class="skip-link sr-only">About</a>
+
+<a href="#services" class="skip-link sr-only">Services</a>
+
+<a href="#portfolio" class="skip-link sr-only">Portfolio</a>
+
+<a href="#testimonials" class="skip-link sr-only">Testimonials</a>
+
+<a href="#contact" class="skip-link sr-only">Contact</a>
+
+<a href="#footer" class="skip-link sr-only">Footer</a>
+
+<a href="#back-to-top" class="skip-link sr-only">Back to top</a>
+
+<a href="#top" class="skip-link sr-only">Top</a>
+
+<header class="bg-white shadow sticky top-0 z-10">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="#" class="text-2xl font-bold text-gray-800">Green Thumb Gardens</a>
+    <button id="nav-toggle" class="md:hidden focus:outline-none" aria-label="Toggle navigation">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+           viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+    <nav id="primary-nav" class="hidden md:flex space-x-6">
+      <a href="#hero" class="text-gray-700 hover:text-gray-900 focus-visible:outline">Home</a>
+      <a href="#about" class="text-gray-700 hover:text-gray-900 focus-visible:outline">About</a>
+      <a href="#services" class="text-gray-700 hover:text-gray-900 focus-visible:outline">Services</a>
+      <a href="#portfolio" class="text-gray-700 hover:text-gray-900 focus-visible:outline">Portfolio</a>
+      <a href="#testimonials" class="text-gray-700 hover:text-gray-900 focus-visible:outline">Testimonials</a>
+      <a href="#contact" class="text-gray-700 hover:text-gray-900 focus-visible:outline">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section id="hero" class="hero">
+  <div class="max-w-2xl">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome to Green Thumb Gardens</h1>
+    <p class="text-lg md:text-xl mb-6">Cultivating beauty, one garden at a time.</p>
+    <a href="#contact" class="bg-white text-gray-800 py-2 px-4 rounded hover:bg-gray-200 focus-visible:outline">Get in Touch</a>
+  </div>
+</section>
+
+<section id="about" class="py-12 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="font-heading text-3xl text-center mb-8">About Us</h2>
+    <p class="text-center max-w-3xl mx-auto">
+      Green Thumb Gardens is dedicated to transforming outdoor spaces into vibrant,
+      sustainable, and beautiful environments. Our team of experienced horticulturists
+      and designers work closely with clients to bring their vision to life, whether
+      it's a private backyard oasis or a public park.
+    </p>
+  </div>
+</section>
+
+<section id="services" class="py-12 bg-gray-100">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="font-heading text-3xl text-center mb-8">Our Services</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="card bg-white p-6 rounded shadow invisible">
+        <h3 class="font-heading text-xl mb-2">Landscape Design</h3>
+        <p>Custom designs that reflect your style and the natural surroundings.</p>
+      </div>
+      <div class="card bg-white p-6 rounded shadow invisible">
+        <h3 class="font-heading text-xl mb-2">Garden Installation</h3>
+        <p>Professional installation of plants, hardscapes, and irrigation systems.</p>
+      </div>
+      <div class="card bg-white p-6 rounded shadow invisible">
+        <h3 class="font-heading text-xl mb-2">Maintenance Services</h3>
+        <p>Ongoing care to keep your garden thriving year-round.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="py-12 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="font-heading text-3xl text-center mb-8">Our Portfolio</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <a href="#" class="card bg-gray-200 p-4 rounded invisible">
+        <img src="https://picsum.photos/400/300?img=1" alt="Portfolio image 1" class="w-full h-auto rounded">
+      </a>
+      <a href="#" class="card bg-gray-200 p-4 rounded invisible">
+        <img src="https://picsum.photos/400/300?img=2" alt="Portfolio image 2" class="w-full h-auto rounded">
+      </a>
+      <a href="#" class="card bg-gray-200 p-4 rounded invisible">
+        <img src="https://picsum.photos/400/300?img=3" alt="Portfolio image 3" class="w-full h-auto rounded">
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="py-12 bg-gray-100">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="font-heading text-3xl text-center mb-8">Testimonials</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <article class="card bg-white p-6 rounded shadow invisible">
+        <p class="italic mb-4">"The team transformed my backyard into a paradise! Highly recommend."</p>
+        <p class="font-bold">- Jane Doe</p>
+      </article>
+      <article class="card bg-white p-6 rounded shadow invisible">
+        <p class="italic mb-4">"Professional, creative, and attentive to detail. Our garden looks amazing."</p>
+        <p class="font-bold">- John Smith</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-12 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <h2 class="font-heading text-3xl text-center mb-8">Contact Us</h2>
+    <form id="contact-form" class="space-y-4 max-w-lg mx-auto">
+      <div>
+        <label for="name" class="block font-semibold mb-1">Name</label>
+        <input type="text" id="name" name="name" class="w-full border rounded py-2 px-3 focus-visible:outline" required>
+        <div class="error-message text-red-600 text-sm"></div>
+      </div>
+      <div>
+        <label for="email" class="block font-semibold mb-1">Email</label>
+        <input type="email" id="email" name="email" class="w-full border rounded py-2 px-3 focus-visible:outline" required>
+        <div class="error-message text-red-600 text-sm"></div>
+      </div>
+      <div>
+        <label for="message" class="block font-semibold mb-1">Message</label>
+        <textarea id="message" name="message" rows="5" class="w-full border rounded py-2 px-3 focus-visible:outline" required></textarea>
+        <div class="error-message text-red-600 text-sm"></div>
+      </div>
+      <button type="submit" class="bg-gray-800 text-white py-2 px-4 rounded hover:bg-gray-700 focus-visible:outline">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-gray-800 text-white py-8">
+  <div class="max-w-5xl mx-auto px-4 text-center">
+    <p>&copy; 2024 Green Thumb Gardens. All rights reserved.</p>
+  </div>
+</footer>
+
+<button id="back-to-top" class="fixed bottom-6 right-6 bg-gray-800 text-white p-3 rounded-full hidden focus-visible:outline"
+        aria-label="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+       viewBox="0 0 24 24" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M5 15l7-7 7 7"/>
+  </svg>
+</button>
+
+<script>
+  // Navigation toggle
+  document.getElementById('nav-toggle').addEventListener('click', function () {
+    const nav = document.getElementById('primary-nav');
+    nav.classList.toggle('hidden');
+  });
+
+  // Back to top button
+  const backToTopBtn = document.getElementById('back-to-top');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.remove('hidden');
+    } else {
+      backToTopBtn.classList.add('hidden');
+    }
+  });
+  backToTopBtn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // IntersectionObserver for fade-in
+  const observerOptions = {
+    threshold: 0.2
+  };
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.remove('invisible');
+        entry.target.classList.add('visible', 'transition', 'duration-700', 'ease-out');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.invisible').forEach(el => {
+    revealObserver.observe(el);
+  });
+
+  // Form validation
+  const form = document.getElementById('contact-form');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    let valid = true;
+
+    // Clear previous errors
+    form.querySelectorAll('.error-message').forEach(el => el.textContent = '');
+
+    // Name validation
+    const name = form.name.value.trim();
+    if (name.length < 2) {
+      valid = false;
+      form.name.nextElementSibling.textContent = 'Name must be at least 2 characters.';
+    }
+
+    // Email validation
+    const email = form.email.value.trim();
+    const emailPattern = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+    if (!emailPattern.test(email)) {
+      valid = false;
+      form.email.nextElementSibling.textContent = 'Please enter a valid email address.';
+    }
+
+    // Message validation
+    const message = form.message.value.trim();
+    if (message.length < 10) {
+      valid = false;
+      form.message.nextElementSibling.textContent = 'Message must be at least 10 characters.';
+    }
+
+    if (valid) {
+      // Simulate form submission
+      alert('Thank you for your message! We will get back to you soon.');
+      form.reset();
+    }
+  });
+</script>
+</body></html>
